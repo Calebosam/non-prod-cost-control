@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.hypothesis/
+*.tfstate
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+*.zip
+.gitkeep

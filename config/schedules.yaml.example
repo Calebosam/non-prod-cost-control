@@ -1,0 +1,16 @@
+# Central configuration for cost governance framework
+# This file is loaded by the dispatcher Lambda when config_mode is "config" or "both"
+
+schedules:
+  office-hours:
+    start_cron: "cron(0 8 ? * MON-FRI *)"
+    stop_cron: "cron(0 18 ? * MON-FRI *)"
+  extended:
+    start_cron: "cron(0 6 ? * MON-SAT *)"
+    stop_cron: "cron(0 22 ? * MON-SAT *)"
+
+resources:
+  ec2:
+    instance_ids:
+      - i-0123456789abcdef0
+      - i-0123456789abcdef1

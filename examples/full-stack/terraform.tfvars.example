@@ -1,0 +1,6 @@
+region      = "us-east-1"
+name_prefix = "cost-gov"
+tags = {
+  Environment = "non-prod"
+  ManagedBy   = "cost-governance"
+}
